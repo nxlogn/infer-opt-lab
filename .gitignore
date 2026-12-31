@@ -1,0 +1,22 @@
+# Python / venv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Model weights & huge artifacts
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.gguf
+hf_cache/
+
+# Profiler & temp logs
+*.nsys-rep
+*.ncu-rep
+*.sqlite
+*.log
+.DS_Store
